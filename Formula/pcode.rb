@@ -1,8 +1,8 @@
 class Pcode < Formula
   desc "Terminal-native AI coding agent built for long-running and parallel work"
   homepage "https://github.com/aweis89/pcode"
-  url "https://github.com/aweis89/pcode/releases/download/v0.1.11/pcode-0.1.11-src.tar.gz"
-  sha256 "1abbe9bf92d2c95c0dfa8e369c1272a54b6af5473a46b3657ef663dcfa91e376"
+  url "https://github.com/aweis89/pcode/releases/download/v0.1.12/pcode-0.1.12-src.tar.gz"
+  sha256 "6fe41b8ee8f75df561cfb94027582fde4316fa58eebc59fbf00f0ea5ff7bb5de"
   head "https://github.com/aweis89/pcode.git", branch: "master"
 
   # Prebuilt extension modules (jiter's, for one) carry @rpath dylib IDs with no
